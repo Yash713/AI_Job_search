@@ -35,7 +35,7 @@ Formula: **[Title] + [relevant keyword from posting]**
 Examples based on your background:
 - "Lead Java Developer | High-Throughput Microservices with Kafka"
 - "Backend Engineer | Performance Optimization & Legacy Modernization"
-- "Java + AI Engineer | RAG Systems & LLM Orchestration"
+- "Senior Backend Engineer | Java, Kafka & Cloud-Native Microservices"
 
 ## Scannable Structure (Best Practice)
 
@@ -57,7 +57,7 @@ The cover letter is **not a CV repetition**. It should be forward-looking:
 - Lead with system design + performance optimization capabilities
 - Emphasize ability to modernize legacy systems and reduce technical debt
 - Highlight Kafka event-driven architecture expertise for real-time processing needs
-- Mention Generative AI integration if role touches AI/ML
+- If the role is backend-focused and mentions AI/LLM integration as a nice-to-have, one brief sentence on self-studying GenAI (RAG, LangChain) works as a forward-looking signal — never lead with it, and never imply production experience
 - Always quantify impact: "I cut latency by 45%" not "I improved performance"
 
 ## Cover Letter Structure
@@ -84,7 +84,7 @@ The cover letter is **not a CV repetition**. It should be forward-looking:
 - **Kafka/Streaming:** Event-driven pipelines, 300% scalability improvement, 5s → 200ms latency
 - **Performance Optimization:** Query tuning, thread-pool configuration, 35% batch runtime reduction
 - **Legacy Modernization:** Migrated monoliths, reduced cost by 25%, improved stability by 25%
-- **AI Orchestration:** RAG, LangChain4j, multi-agent workflows (for AI roles)
+- **AI Enthusiasm (self-study only):** RAG, LangChain4j — mention briefly as a forward-looking interest for backend roles that touch AI/LLM integration; never as production experience, and never for AI/ML-titled roles
 
 ### Motivation / Why This Company (place early)
 - The **first section** after the opening should explain why you're applying to *this specific company*
@@ -130,11 +130,10 @@ The cover letter is **not a CV repetition**. It should be forward-looking:
 - Emphasize: 5+ years experience, 95%+ SLA, batch processing, legacy modernization
 - Example: "Designed fault-tolerant microservices handling regulatory data ingestion at Goldman Sachs"
 
-### Generative AI / LLM Roles
-- Lead with: RAG, LangChain4j, Spring AI, Vector Databases, Multi-Agent Workflows
-- Emphasize: Production guardrails, evaluation frameworks (DeepEval/Ragas), hybrid search
-- Frame Java expertise as the foundation for robust AI systems: "Built production-grade RAG systems using Spring Boot and LangChain4j"
-- Be honest: "I am actively deepening my GenAI expertise while leveraging my proven Java microservices background"
+### Backend Roles Mentioning AI/LLM Integration (nice-to-have, not the core requirement)
+- Not a targeted role type — Yash is not applying to AI/ML-titled positions
+- Lead with Java/Spring Boot/Kafka as always; add at most one sentence on GenAI self-study, placed after the core technical pitch
+- Be honest and specific about the boundary: "I'm also self-studying RAG and LangChain through personal projects, with an eye toward bringing AI-augmented approaches into backend infrastructure" — never "I've built production RAG systems" or similar claims of professional experience
 
 ### Cloud/DevOps Roles
 - Lead with: AWS (Certified Solutions Architect), Docker, Kubernetes, Jenkins, CI/CD
@@ -160,13 +159,14 @@ The cover letter is **not a CV repetition**. It should be forward-looking:
 - Mention specific technologies (Spring Boot, Kafka Streams, Resilience4j)
 - Highlight Goldman Sachs, Infosys, and British Telecom as relevant domain experience
 - Emphasize both technical depth AND business impact
-- Frame AI work as "applied AI orchestration" not "ML research"
-- Show progression: Software Engineer → Associate Consultant → Lead Consultant
+- Frame GenAI work honestly as self-study/personal exploration, never as production or professional experience
+- Show progression: Software Engineer → Associate Consultant → Senior Developer
 - Mention mentoring and speaking as leadership indicators
 
 ### DON'T:
 - Claim experience with TensorFlow, PyTorch, or deep learning research (not in your resume)
-- Oversell AI expertise - be honest (intermediate in GenAI, expert in Java/Kafka)
+- Claim production or professional GenAI/RAG experience - it is self-study only, be upfront about that
+- Target or emphasize AI/ML-titled roles - core target is backend/Java engineering; GenAI is a forward-looking enthusiasm signal only, never the pitch
 - Use vague phrases like "improved performance" without numbers
 - Mention technologies from your certifications that you haven't used professionally
 - Overstate management experience - you're a technical lead, not a people manager
@@ -185,5 +185,5 @@ Every claim in your cover letter should follow this pattern:
 **Claim:** I drive legacy modernization projects.
 **Evidence:** At Reward360, I led ICICI DTR microservices migration, achieving 40% performance gain and 25% cost reduction.
 
-**Claim:** I bring AI expertise to production systems.
-**Evidence:** I've built RAG-based systems with LangChain4j and Spring AI, with a focus on evaluation guardrails and semantic grounding.
+**Claim:** I'm proactively building AI-augmented engineering skills alongside my core backend expertise.
+**Evidence:** I self-study GenAI concepts (RAG, LangChain4j, Spring AI) through personal side projects, with the goal of eventually bringing these approaches into backend infrastructure. This is self-study, not production experience.

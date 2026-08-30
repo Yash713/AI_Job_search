@@ -1,4 +1,4 @@
-%% Example CV - [YOUR_NAME]
+%% Example CV - Yash Sharma
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
@@ -33,7 +33,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Yash Sharma - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -41,15 +41,16 @@
 }}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
 % personal data
-\name{[First]}{[Last]}
+\name{Yash}{Sharma}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\address{Bangalore, Karnataka, India}{}{}
+\phone[mobile]{+91-9783877544}
+\email{yashu561323@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/yash-sharma131/}{LinkedIn}, \href{https://github.com/Yash713}{GitHub}}
 
 \begin{document}
 
@@ -60,7 +61,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Senior Backend Engineer with 5+ years architecting high-throughput, fault-tolerant microservices in Java (8/11/17) and Spring Boot. Built event-driven Kafka pipelines that cut data latency by up to 45-300\% across production systems, modernized legacy platforms in financial services and telecom, and maintained 95\%+ SLA adherence in production. Brings a clean-code, TDD-first engineering discipline and a consistent record of measurable performance gains to product teams building at scale.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -70,15 +71,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Java \& Spring Ecosystem}: Java (SE 8/11/17), Spring Boot, Spring Cloud, Spring Security, Spring Batch, Hibernate, Microservices Architecture, RESTful API Design
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Event-Driven \& Streaming Systems}: Apache Kafka, Kafka Streams, Resilience4j, high-throughput real-time pipelines, fault-tolerant batch processing
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Legacy Modernization}: Decoupling monolithic architectures, safely migrating to microservices, cutting processing latency to meet enterprise SLAs
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Cloud \& DevOps}: AWS (Certified Solutions Architect), Docker, Kubernetes, Jenkins CI/CD, Redis, PostgreSQL, MongoDB, Elasticsearch, MySQL
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Testing \& Code Quality}: Test-Driven Development, JUnit 5, Mockito, SonarQube, Swagger Documentation
 
 \end{itemize}
 
@@ -91,31 +92,45 @@
 \begin{itemize}
 
 % --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Jun 2024-Present}{Senior Developer}{Genpact (on-site: Goldman Sachs -- FCC Engineering)}{Bangalore, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item {Architected Java Spring Boot microservices for regulatory data ingestion, validation, and audit-trail workflows}
+    \item {Built event-driven near-real-time pipelines using Apache Kafka \& Kafka Streams, reducing data latency by 45\% across 10+ services}
+    \item {Optimized Mortgage batch jobs using Spring Batch, cutting runtime by 35\% via query tuning and thread-pool configuration}
+    \item {Applied Resilience4j Circuit Breaker, reducing cascading failures by 40\%; maintained 95\%+ SLA adherence and cut MTTR by 40\% during on-call P1/P2 incidents}
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{May 2024 - Jun 2024}{Consultant -- Java Developer}{Infogain}{Noida, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item {Resolved 50+ critical defects in a legacy Java codebase, improving stability by 25\%}
+    \item {Applied TDD with JUnit 5 \& Mockito, achieving 80\%+ unit test coverage on new modules}
+    \item {Reduced production incident backlog by 60\% through root-cause analysis and targeted fixes}
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Aug 2022 - Apr 2024}{Associate Consultant -- Java Backend Developer}{Infosys Limited}{Pune, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item {Modernized British Telecom's infrastructure with Kafka, improving scalability by 300\% and cutting latency from 5s to 200ms}
+    \item {Built HDFC push notification system delivering 100K+ daily notifications with 99.9\% success rate}
+    \item {Engineered Redis OTP service for StarHub: sub-100ms response time, 50K+ concurrent requests}
+\end{itemize}}}
+
+\vspace{3pt}
+
+% --- Earlier Role ---
+\needspace{5\baselineskip}
+\item{\cventry{Oct 2021 - Jul 2022}{Software Engineer I -- Java Developer}{Reward360 Global Services}{Bangalore, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Led ICICI DTR microservices migration: 40\% performance gain, 25\% cost reduction}
+    \item {Built Spring Batch pipelines processing 1M+ records/day with fault-tolerant retry logic; achieved 99.5\% system uptime over 9 consecutive months}
 \end{itemize}}}
 
 \end{itemize}
@@ -128,14 +143,8 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2016-2020}{B.Tech}{Rajasthan Technical University}{Kota, India}{}{\vspace{1pt}
+Following graduation, used the COVID-19 lockdown period (2020-2021) for intensive self-study in Java, Data Structures \& Algorithms, and System Design ahead of starting professional work at Reward360 in Oct 2021.
 }}
 
 \end{itemize}
@@ -147,28 +156,27 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
+\item {Hindi (native), English (fluent).}
 \end{itemize}
 
 % ============================================================
-%     PUBLICATIONS (optional)
+%     CERTIFICATIONS
 % ============================================================
 
-\section{Publications}
+\section{Certifications}
 \vspace{1pt}
 \begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
+\item{\textbf{Oracle Certified Java SE 11}}
+\item{\textbf{AWS Certified Solutions Architect}}
+\item{\textbf{Spring Professional} -- VMware}
 \end{itemize}
 
 % ============================================================
-%     HONORS AND AWARDS (optional)
+%     PUBLICATIONS / HONORS AND AWARDS
 % ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
-\end{itemize}
+% None currently - omitted rather than left as placeholder text. Add a
+% \section{Publications} or \section{Honors and Awards} block here if either
+% becomes applicable.
 
 % ============================================================
 %     REFERENCES

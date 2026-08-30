@@ -60,9 +60,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Java (SE 8/11/17), Spring Boot/Cloud/Security/Batch, Apache Kafka & Kafka Streams, Microservices architecture, RESTful API design, high-throughput/event-driven systems, performance optimization, legacy modernization
+**Moderate match areas:** Kotlin, Python, AWS/Azure/Docker/Kubernetes/Jenkins CI-CD, Redis, PostgreSQL/MongoDB/Elasticsearch/MySQL, TDD (JUnit 5/Mockito), React/JavaScript basics
+**Weak match areas:** Generative AI/LLM production engineering (self-study only, not professional experience — see 01-candidate-profile.md), formal people management, frontend-focused roles, non-JVM backend stacks (Go, Node.js, .NET) unless clearly transferable
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +74,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Java backend/microservices engineering in financial services (Goldman Sachs FCC Engineering via Genpact), telecom (British Telecom, StarHub), and fintech/banking (HDFC, ICICI)
+**Moderate:** Cloud/DevOps-adjacent work (AWS-certified, Docker/Kubernetes/Jenkins used within Java projects), event-driven data engineering (Kafka pipelines, ETL, batch processing)
+**Entry-level:** Generative AI/LLM engineering roles (self-study only, no professional experience); formal engineering-management roles
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -107,19 +107,20 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Land a Senior/Lead Backend (Java) Engineer role at a product-based company, not a service/IT-consulting firm
+- Build and modernize scalable, high-throughput, event-driven systems (Kafka, microservices) at a company operating at real scale
+- Grow technical leadership and mentoring scope while staying hands-on; not pivoting into people management
+- Eventually bring AI-augmented approaches (RAG, LangChain) into backend infrastructure work, building on current self-study
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize: solving complex technical/performance problems, architecting event-driven/microservices systems, modernizing legacy systems, mentoring engineers, technical speaking
+- Tasks that drain: bureaucracy, micromanagement, maintaining legacy Java 8 monoliths with no modernization roadmap, purely frontend work
+- Non-task factors: autonomy with clear ownership, strong engineering practices (CI/CD, TDD, code review), collaborative team culture
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Currently employed (Genpact, on-site at Goldman Sachs FCC Engineering); current compensation ~23 LPA, open for 34 LPA+ — a meaningful compensation increase at a product-based company is a primary driver
+- **Flexibility**: Open to hybrid, full remote, or onsite; open to relocating anywhere in India — no hard location constraint
+- **Professional development**: Wants to deepen backend/distributed-systems expertise and technical leadership/mentoring scope; GenAI is a personal-interest area, not a professional development target for this search
 
 ### 6. Salary Benchmark (Optional)
 

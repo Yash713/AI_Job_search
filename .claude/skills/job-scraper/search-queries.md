@@ -13,13 +13,15 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 ## Search Sites
 
 Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by `linkedin-search` CLI
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+- **naukri.com** - India's largest general job board. No CLI skill ships for it yet; `site:` queries below are the fallback until one is scaffolded with `/add-portal`
+- **linkedin.com/jobs** - LinkedIn job listings (filter: India / Bangalore); also covered by `linkedin-search` CLI
+- **foundit.in** (formerly Monster India) - secondary general India job board (optional, `site:` fallback only)
+- **hirist.tech** - India tech/product-company-focused job board (optional, `site:` fallback only)
 
 Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+- Direct Google searches with `site:` filters for known target companies (see Target Companies below)
+
+Danish portal demos (`jobindex-search`, `jobbank-search`, `jobdanmark-search`, `jobnet-search`) ship disabled and stay disabled - not relevant to an India-based search.
 
 ## Query Categories
 
@@ -27,54 +29,79 @@ Queries are grouped by priority. Write **each category in every language from yo
 
 **Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Senior Java / Backend Engineer
 
-These match your strongest and most desired career direction.
-
-```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
-```
-
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
-
-These match your domain expertise.
+These match your strongest and most desired career direction - core Java backend roles at product companies.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:naukri.com "Senior Java Developer" India
+site:naukri.com "Senior Backend Engineer" India
+site:naukri.com "Spring Boot" "Apache Kafka" India
+site:linkedin.com/jobs "Senior Java Developer" India
+site:linkedin.com/jobs "Senior Backend Engineer" India
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 2: Lead Software Engineer (Java)
 
-Adjacent roles you could pivot into.
-
-```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
-```
-
-### Priority 4: Broader Technical / Consulting
-
-Wider net for general technical roles.
+Leadership-track backend roles one step up in scope.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:naukri.com "Lead Software Engineer" Java India
+site:naukri.com "Lead Java Developer" Microservices India
+site:linkedin.com/jobs "Lead Software Engineer" Java India
 ```
+
+### Priority 3: Backend Engineering Manager (Technical Lead)
+
+Broader/more managerial tier - still hands-on technical leadership, not a pure people-manager track.
+
+```
+site:naukri.com "Backend Engineering Manager" India
+site:naukri.com "Technical Lead" Java Spring Boot India
+site:linkedin.com/jobs "Engineering Manager" Java Backend India
+```
+
+### Priority 4: Broader Java Backend / Cloud-Native
+
+Wider net using core skill keywords across general Java backend roles.
+
+```
+site:naukri.com "Java 17" "Spring Boot" developer India
+site:naukri.com "Microservices" Java AWS Docker Kubernetes India
+site:linkedin.com/jobs "Java" "Kafka" "Microservices" India
+```
+
+## Target Companies to Monitor
+
+Product-based companies to watch specifically, via their career pages or `site:` company-specific searches:
+
+- **Global Big Tech:** Google, Microsoft, Amazon, Oracle, Salesforce, Adobe, SAP, Intuit, Atlassian
+- **Indian product/fintech:** Paytm, Razorpay, PhonePe, CRED, Groww, Flipkart, Swiggy, Myntra, Uber
+- **Quant/financial services:** JP Morgan Chase, Goldman Sachs, DE Shaw, Morgan Stanley, Citadel
+- **Global payments/fintech:** PayPal
+
+### Target Company Career Pages (direct site: search)
+
+For each target company above, run a WebSearch with a `site:` filter scoped to that company's own careers/jobs domain, rather than relying only on aggregators - this catches roles aggregators haven't indexed yet and confirms the posting is the employer's own canonical page.
+
+```
+site:<company-domain>/careers "Java" backend India
+site:<company-domain>/jobs "Java" backend India
+```
+
+Since exact career-subdomain conventions vary by company (e.g. `careers.<company>.com`, `jobs.<company>.com`, `<company>.com/careers`) and can change, don't hardcode a fixed domain list here - resolve the correct domain per company at search time (a plain `<company> careers site` search finds it in one query if unsure), then scope the `site:` filter to it.
+
+**After finding a candidate posting, fetch its detail page** (WebFetch, retrying a 403 with browser headers per `.claude/skills/job-application-assistant/09-web-research.md`) to verify the actual tech stack and location match before treating it as a real candidate - a title match on a listing page is not enough, per this file's existing "Store a URL that actually resolves to the posting" guidance in the job-scraper skill.
+
+**Prioritize the most recently posted roles.** When a company's career page or search results support sorting or filtering by posting date, prefer that over an unsorted listing, and when presenting results from this section, order by posting date (newest first) the same way `/rank` Step 3 uses deadline urgency as a tiebreaker - freshness is what keeps a direct company-page sweep worth the extra queries over just trusting aggregators.
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+Open to relocating anywhere in India, and open to hybrid, full remote, or onsite - so there is no hard commute constraint. Use this as the working filter instead:
+- **Ideal:** Bangalore, Karnataka (current base)
+- **Acceptable:** Any major Indian tech hub - Pune, Hyderabad, Mumbai, NCR/Gurgaon, Chennai - given openness to relocate
+- **Also acceptable:** Fully remote roles (any location), given openness to full remote
+- **Too far:** None specified - no hard geographic exclusion given current constraints
 
 ## Language Filter
 

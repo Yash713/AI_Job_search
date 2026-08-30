@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Yash Sharma
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Yash Sharma, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,76 +16,90 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Yash Sharma
+- **Location:** Bangalore, Karnataka, India (open to relocating anywhere in India; open to hybrid, full remote, or onsite)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | English | Fluent (full professional proficiency) |
+  | Hindi | Native |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed (Genpact, on-site at Goldman Sachs FCC Engineering), open to new opportunities
+- **LinkedIn headline:** "Senior Backend Engineer | Java | Microservices | Kafka"
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **B.Tech** (04/2016-05/2020) - Rajasthan Technical University, Kota, India
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Senior Developer** (06/2024 - Present) - **Genpact** (parent company / employer of record; on-site as a contingent worker at Goldman Sachs – FCC Engineering, Bangalore)
+  - Architected Java Spring Boot microservices for regulatory data ingestion, validation, and audit-trail workflows
+  - Built event-driven Kafka/Kafka Streams pipelines, reducing data latency by 45% across 10+ services
+  - Applied Resilience4j circuit breakers (40% fewer cascading failures); maintained 95%+ SLA adherence, cut MTTR by 40%
+- **Consultant – Java Developer** (05/2024 - 06/2024) - **Infogain** (Noida)
+  - Resolved 50+ critical defects in a legacy Java codebase, improving stability by 25%; cut incident backlog by 60%
+- **Associate Consultant – Java Backend Developer** (08/2022 - 04/2024) - **Infosys Limited** (Pune)
+  - Modernized British Telecom's infrastructure with Kafka: 300% scalability gain, latency cut from 5s to 200ms
+  - Built HDFC push notification system (100K+ daily notifications, 99.9% success) and a sub-100ms Redis OTP service for StarHub
+- **Software Engineer I – Java Developer** (10/2021 - 07/2022) - **Reward360 Global Services** (Bangalore)
+  - Led ICICI DTR microservices migration: 40% performance gain, 25% cost reduction
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Java (SE 8/11/17), Spring Boot, Spring Cloud, Spring Security, Spring Batch, Apache Kafka & Kafka Streams, Microservices Architecture, RESTful API Design
+- **Secondary:** Kotlin, Python, Redis, PostgreSQL, MongoDB, Elasticsearch, MySQL, AWS (Certified), Docker, Kubernetes, Jenkins/CI-CD, TDD (JUnit 5, Mockito), React/JavaScript
+- **Domain:** High-throughput event-driven systems, legacy modernization, financial services/regulatory engineering (Goldman Sachs FCC), banking & telecom platforms
+- **Software:** IntelliJ IDEA, VS Code, Postman, Swagger, SonarQube, JIRA, GitHub/GitLab, AWS Console; uses AI-assisted coding tools (Claude Code, GitHub Copilot, Cursor, Devin AI, CodeRabbit) daily to accelerate development
+- **Also self-studying:** Generative AI / RAG / LangChain / vector databases, through personal side projects — not yet production experience, with the explicit intent of eventually applying this to backend infrastructure. Mention as a forward-looking enthusiasm signal in applications, never as a qualification for an AI/ML-focused role or as evidence of production GenAI experience.
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Oracle Certified Java SE 11**
+- **AWS Certified Solutions Architect**
+- **Spring Professional** - VMware
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+None.
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+None currently listed.
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Deliberate, data-driven decision-maker** - gathers data, evaluates options, then acts decisively and efficiently
+- **Collaborative technical leader** - prefers teamwork with clear ownership and accountability; mentors team members and speaks on system design/microservices
+- **Strengths:** Complex technical problem-solving, performance optimization, legacy modernization, clean-code advocacy, mentoring
+- **Growth areas:** Formal people-management experience (currently a technical/individual-contributor lead, not a people manager)
+- **Thrives in:** Fast-paced, high-impact, product-based engineering teams with strong engineering practices (CI/CD, TDD, code review) and autonomy with clear ownership
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Architecting and modernizing high-throughput, event-driven backend systems (Kafka, microservices)
+- Mentoring engineers and speaking on system design and architecture
+- Self-studying Generative AI (RAG, LangChain) with the goal of eventually applying it to backend infrastructure
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Product-based Big Tech: Google, Microsoft, Amazon, Adobe, SAP, Intuit, Atlassian, Oracle, Salesforce
+- Indian product/fintech: Paytm, Razorpay, PhonePe, CRED, Groww, Flipkart, Swiggy, Myntra, Uber
+- Quant/financial services: JP Morgan Chase, Goldman Sachs, DE Shaw, Morgan Stanley, Citadel
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Service-based/IT-consulting companies (product-based companies only)
+- Legacy-only Java 8 monoliths with no modernization path
+- Purely frontend-focused roles
+- Weak engineering culture (no CI/CD, no TDD, no code review discipline)
+- Compensation below current 23 LPA baseline; open for 34 LPA+
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

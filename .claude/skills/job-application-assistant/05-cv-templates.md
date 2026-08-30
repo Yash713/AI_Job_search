@@ -130,11 +130,11 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Senior Backend / Java Engineer roles (product companies):**
+> Senior Backend Engineer with 5+ years architecting high-throughput, fault-tolerant microservices in Java (8/11/17) and Spring Boot. Built event-driven Kafka pipelines that cut data latency by up to 45-300% across production systems, modernized legacy platforms in financial services and telecom, and maintained 95%+ SLA adherence in production. Brings a clean-code, TDD-first engineering discipline and a consistent record of measurable performance gains to product teams building at scale.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For FinTech / Regulated Financial Services roles:**
+> Senior Java Backend Engineer with direct experience building regulatory data ingestion and audit-trail systems for Goldman Sachs (via Genpact's FCC Engineering practice), alongside modernizing banking and fintech platforms at HDFC and ICICI. Combines deep Spring Boot/Kafka expertise with the compliance rigor and data-integrity discipline financial institutions demand, backed by a consistent record of cutting latency and improving reliability in production.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

@@ -24,7 +24,7 @@ Yash Sharma's behavioral pattern is **Analytical Driver** — a combination of t
 - **Technical Problem-Solver:** Quickly identifies root causes in complex systems — evidenced by resolving 50+ critical defects and reducing production incident backlog by 60%
 - **Performance Optimizer:** Obsessively tunes systems for speed and efficiency — cut latency from 5s to 200ms, reduced batch runtime by 35%, and achieved sub-200ms P99 API latency
 - **Mentor & Knowledge Sharer:** Actively conducts technical talks and mentoring sessions on System Design and Microservices, balancing individual contribution with team growth
-- **Adaptable & Versatile:** Moves seamlessly across domains — banking (Goldman Sachs), telecom (British Telecom, StarHub), fintech (HDFC, ICICI) — and technologies (Java to Kafka to GenAI)
+- **Adaptable & Versatile:** Moves seamlessly across domains — banking (Goldman Sachs), telecom (British Telecom, StarHub), fintech (HDFC, ICICI) — and technologies (Java to Kafka), with self-driven exploration of GenAI tooling (RAG, LangChain) alongside core backend work
 - **Agile & On-Call Ready:** Comfortable in high-stakes production environments with 95%+ SLA adherence and reduced MTTR during incidents
 
 ## How You Work Best
@@ -35,7 +35,8 @@ Yash Sharma's behavioral pattern is **Analytical Driver** — a combination of t
 - **Remote-friendly:** Has experience with distributed teams and on-site client environments, comfortable with hybrid or fully remote setups
 
 ## Growth Areas (frame positively in applications)
-- **Depth in Generative AI:** While I've built RAG systems and multi-agent workflows, I'm actively deepening my expertise in production-grade AI evaluation, guardrails, and semantic grounding — making me a strong candidate for AI-forward teams
+- **Generative AI in production:** I'm self-studying GenAI (RAG, LangChain) through personal side projects with the intent to eventually apply it to backend infrastructure — genuine enthusiasm and a forward-looking signal, but not yet production experience, and not a role type I'm actively targeting
+- **Formal people management:** I've led migrations and mentored engineers as a technical/individual-contributor lead, but haven't held a formal people-management title
 - **Frontend Experience:** My primary strength is backend and systems design, but I have foundational React/JavaScript experience, enabling me to collaborate effectively with frontend teams
 - **Cloud-native mastery:** AWS-certified and actively building Kubernetes/container expertise, with a focus on moving from "cloud-aware" to "cloud-native" architecture
 
@@ -49,7 +50,7 @@ When a job posting mentions these keywords, it's a **strong behavioral fit**:
 - "Java 11/17" or "Spring Boot"
 - "Clean code" or "SOLID principles"
 - "Resilience" or "fault-tolerant"
-- "AI/LLM integration" or "RAG"
+- "AI/LLM integration" or "RAG" (as a nice-to-have alongside core backend work — genuine enthusiasm, not a claimed qualification)
 - "CI/CD" or "DevOps culture"
 - "Mentoring" or "technical leadership"
 
@@ -57,14 +58,14 @@ When a job posting mentions these, flag as **potential friction** (not deal-brea
 - "Greenfield development only" — I excel at modernization, not just new builds
 - "Heavy frontend focus" (React-only roles) — my strengths are in backend and systems
 - "Legacy Java 8 monolith with no modernization plan" — I prefer evolution over maintenance
-- "No AI/ML exposure" — I'm actively pursuing AI engineering, so a role without AI touchpoints may not fully engage me
+- "AI/ML engineer" or "ML research" as the core role (not a nice-to-have) — I'm a backend engineer with GenAI enthusiasm, not an AI/ML specialist; this role type is not a good fit
 
 ## Management Style Preferences
 - **Works best with:** Managers who provide autonomy with clear goals, trust technical judgment, prioritize code quality, and invest in team growth and learning
 - **Works less well with:** Micromanagement, lack of technical mentorship, reactive firefighting without root-cause analysis, and teams that deprioritize testing and documentation
 
 ## Using This in Applications
-- **Cover letters:** Emphasize the "results-driven optimizer" and "AI-curious engineer" persona — show how my background in high-performance systems is relevant to the target role
+- **Cover letters:** Emphasize the "results-driven optimizer" persona — show how my background in high-performance systems is relevant to the target role. A brief, honest mention of self-studying GenAI (RAG, LangChain) can work as a forward-looking enthusiasm signal, but only for backend roles, and only if it doesn't crowd out the core Java/Kafka pitch
 - **CV:** Keep achievement-focused and metric-heavy — every bullet should quantify impact
-- **Interviews:** Lead with STAR examples from Genpact (resilience/incident response), Infosys (modernization/latency reduction), and Reward360 (migration/cost savings). For AI roles, highlight LangChain4j/RAG projects as evidence of rapid upskilling
-- **Don't overstate:** I have never claimed to be a pure ML researcher — my AI work is applied and architecturally focused (systems + LLM orchestration). Be honest about depth (intermediate) vs. expert (Java/Kafka)
+- **Interviews:** Lead with STAR examples from Genpact (resilience/incident response), Infosys (modernization/latency reduction), and Reward360 (migration/cost savings). If asked about GenAI, be upfront that it's self-study through side projects, not production experience
+- **Don't overstate:** I am not an ML researcher or a production GenAI engineer — my GenAI work (RAG, LangChain4j) is personal self-study, not professional experience. I'm not targeting AI/ML-titled roles; I'm a Senior Backend/Java engineer who is genuinely enthusiastic about eventually bringing AI-augmented approaches into backend infrastructure. Be honest about depth (self-study/exploratory) vs. expert (Java/Kafka)
