@@ -18,11 +18,13 @@ import sys
 from pathlib import Path
 
 from . import db
+from .cli import _use_utf8_stdio
 
 REQUIRED_COLUMNS = {"name", "profile_url", "title", "mutual_notes"}
 
 
 def main(argv: list[str] | None = None) -> None:
+    _use_utf8_stdio()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--job-id", required=True)
     parser.add_argument("--csv", required=True, type=Path)

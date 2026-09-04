@@ -5,8 +5,8 @@ workflow. It does **not** automate LinkedIn in any way:
 
 - No Playwright, no Selenium, no `linkedin-api`, no browser automation.
 - No code here opens a network connection to `linkedin.com`.
-- The only outbound network call is to `api.anthropic.com`, to draft message
-  text with Claude.
+- The only outbound network calls are to whichever LLM provider is
+  configured (Groq / OpenRouter / Gemini), to draft message text.
 - You add contacts yourself (found manually in LinkedIn's UI), you copy the
   generated draft yourself, you click Send yourself, and you log the result
   yourself with `update-status`.
@@ -18,9 +18,8 @@ workflow. It does **not** automate LinkedIn in any way:
 2. Looks up the CV/cover-letter PDFs this project already generated for a
    job, so you always know exactly which files to attach.
 3. Drafts a connection note (under 280 characters) and a post-connect
-   referral ask (under 300 words) with the Claude API, in the same voice
-   used for your CVs and cover letters (no em-dashes, no cliches, no
-   unbacked claims — see
+   referral ask (under 300 words), in the same voice used for your CVs and
+   cover letters (no em-dashes, no cliches, no unbacked claims — see
    `.claude/skills/job-application-assistant/03-writing-style.md`).
 4. Prints a copy-paste-ready queue: name, profile URL, draft text, and
    absolute file paths to attach.
@@ -33,14 +32,51 @@ Run from the repo root (`D:\Project\ai-job-search`):
 pip install -r linkedin_outreach/requirements.txt
 ```
 
-Then set up your API key:
+Then set up your API keys:
 
 ```bash
 cp linkedin_outreach/.env.example linkedin_outreach/.env
 ```
 
-Edit `linkedin_outreach/.env` and set `ANTHROPIC_API_KEY`. This key is only
-used to call `api.anthropic.com` for drafting text.
+Edit `linkedin_outreach/.env` and fill in whichever provider key(s) you
+have. **A real, already-populated `.env` exists locally for this setup and
+is gitignored** (never commit it). See "Provider chain" below for how the
+keys are used.
+
+## Provider chain
+
+Draft generation tries providers in a fixed order, falling through to the
+next configured credential whenever one is missing, rate-limited, out of
+quota, or otherwise fails:
+
+```
+Groq key 1 -> Groq key 2 -> OpenRouter key 1 -> OpenRouter key 2 -> Gemini key 1 -> Gemini key 2
+```
+
+Each failure is logged to the console (e.g. `[groq-1] unavailable (...) --
+trying next provider.`) and the run continues automatically; you only see
+an error if every configured credential fails. Env vars:
+
+| Var | Purpose |
+|---|---|
+| `GROQ_API_KEY_1` / `_2` | Groq (OpenAI-compatible), default model `openai/gpt-oss-120b` |
+| `OPENROUTER_API_KEY_1` / `_2` | OpenRouter (OpenAI-compatible), default model `minimax/minimax-m3:free` |
+| `GEMINI_API_KEY_1` / `_2` | Google Gemini, default model `gemini-3.6-flash` |
+| `GROQ_MODEL` / `OPENROUTER_MODEL` / `GEMINI_MODEL` | Override the model per provider |
+
+Free-tier model lineups change over time. If a provider starts erroring
+with "model not found" / "no longer available", check
+`console.groq.com/docs/models`, `openrouter.ai/models` (filter by
+`:free`), or the error text Gemini returns (it names the current model),
+then set the matching `*_MODEL` override in `.env`.
+
+Groq's `gpt-oss` models and Gemini's flash models spend part of their
+token budget on hidden reasoning before writing the visible answer. If
+given too little headroom they can burn the whole budget on reasoning and
+return nothing — the code accounts for this with `reasoning_effort: "low"`
+(Groq/OpenRouter), a capped `thinkingBudget` (Gemini), and generous
+`max_tokens`, and treats empty output as a provider failure so it falls
+through to the next credential rather than returning a blank draft.
 
 ## Concept: what's a `job_id`?
 
@@ -103,8 +139,9 @@ python -m linkedin_outreach.cli generate-drafts --job-id fnz_lead_analyst_develo
 
 This looks up `company`/`role` from `job_search_tracker.csv` (or use
 `--company`/`--role` to supply them directly), checks whether the CV/cover
-letter PDFs exist yet, calls Claude to draft both messages for every contact
-still in `drafting` status, and flips them to `ready_to_send`.
+letter PDFs exist yet, drafts both messages (via the provider chain above)
+for every contact still in `drafting` status, and flips them to
+`ready_to_send`.
 
 ### 4. Show the queue and copy-paste
 

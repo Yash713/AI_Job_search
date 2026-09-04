@@ -2,8 +2,8 @@
 
 Nothing in this tool sends anything to LinkedIn or opens a network
 connection to linkedin.com. It tracks contacts you found yourself, drafts
-message text via the Claude API, and prints exactly what to copy into
-LinkedIn's own UI by hand. Run it from the repo root as:
+message text via a configured LLM provider, and prints exactly what to
+copy into LinkedIn's own UI by hand. Run it from the repo root as:
 
     python -m linkedin_outreach.cli <command> [options]
 """
@@ -14,6 +14,18 @@ import sys
 from . import cv_parser, db
 from . import draft_engine
 from .models import ContactStatus, DraftType
+
+
+def _use_utf8_stdio() -> None:
+    # Generated drafts can contain Unicode punctuation (curly quotes, en
+    # dashes). Windows consoles default to a legacy codepage (cp1252) that
+    # can't encode it, which crashes a plain print(). Reconfigure stdout so
+    # printing never crashes regardless of terminal codepage.
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
 
 
 def cmd_add_contact(args: argparse.Namespace) -> None:
@@ -175,6 +187,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> None:
+    _use_utf8_stdio()
     parser = build_parser()
     args = parser.parse_args(argv)
     args.func(args)
