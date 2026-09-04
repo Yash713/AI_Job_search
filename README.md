@@ -1,4 +1,4 @@
-# AI Job Search, creates CV and Cover Letter also apply for you
+# AI Job Search — Creates your CV and cover letter, finds and applies for relevant jobs on your behalf, and tracks your job applications across your email and career/job sites. It sends you email notifications every other day with updates on your applications, including new responses, interview invitations, and application status changes.
 
 *The job search that runs on your machine.*
 
