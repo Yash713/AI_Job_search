@@ -16,6 +16,7 @@ framework_version: 1.1.1
 - **GitHub:** https://github.com/Yash713
 - **Status:** Employed (Genpact, on-site at Goldman Sachs FCC Engineering), open to new opportunities
 - **Constraints:** Open to relocating anywhere in India; open to hybrid, full remote, or onsite
+- **Notice period:** 30 days
 
 ### Languages
 <!-- Every language you can work in professionally, with your honest level. Used by the
@@ -120,7 +121,7 @@ Mention only as a forward-looking enthusiasm signal for backend roles - see
 
 ### Enterprise Tools & Systems
 - JIRA, ServiceNow, Salesforce, GitHub, GitLab
-- AI-Assisted Workflows: Cursor IDE, GitHub Copilot, Devin AI, CodeRabbit
+- AI-Assisted Workflows: Cursor IDE, GitHub Copilot, Devin AI, CodeRabbit, Amazon Q Developer, JetBrains AI Assistant
 
 ### Domain Expertise
 - Microservices Architecture, High-Throughput System Design
@@ -150,7 +151,7 @@ None currently listed.
 - **Clean Code Advocate**: Adept at leveraging SOLID principles and design patterns to improve code quality and maintainability
 - **High-Throughput System Design**: Proven track record of architecting fault-tolerant, event-driven microservices, real-time streaming pipelines, and performance-tuned batch systems handling millions of daily records
 - **Legacy Modernization Leader**: Skilled at identifying complex system bottlenecks, safely decoupling monolithic architectures, and systematically reducing processing latency to meet rigid enterprise SLAs
-- **Forward-Looking, Self-Directed Learner**: Uses AI-assisted coding tools (Claude Code, Copilot, Devin AI) daily and self-studies Generative AI (RAG, LangChain) through side projects, with the intent of bringing AI-augmented approaches into backend infrastructure work
+- **Forward-Looking, Self-Directed Learner**: Uses AI-assisted coding tools (Claude Code, Copilot, Devin AI, Amazon Q Developer, JetBrains AI Assistant) daily and self-studies Generative AI (RAG, LangChain) through side projects, with the intent of bringing AI-augmented approaches into backend infrastructure work
 
 ## Interests
 - **Competitive Programming**: Enjoys solving problems and coding challenges on platforms such as LeetCode and HackerRank

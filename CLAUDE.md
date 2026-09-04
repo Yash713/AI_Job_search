@@ -31,6 +31,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
 - **Status:** Employed (Genpact, on-site at Goldman Sachs FCC Engineering), open to new opportunities
+- **Notice period:** 30 days
 - **LinkedIn headline:** "Senior Backend Engineer | Java | Microservices | Kafka"
 
 ### Education
@@ -55,7 +56,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Primary:** Java (SE 8/11/17), Spring Boot, Spring Cloud, Spring Security, Spring Batch, Apache Kafka & Kafka Streams, Microservices Architecture, RESTful API Design
 - **Secondary:** Kotlin, Python, Redis, PostgreSQL, MongoDB, Elasticsearch, MySQL, AWS (Certified), Docker, Kubernetes, Jenkins/CI-CD, TDD (JUnit 5, Mockito), React/JavaScript
 - **Domain:** High-throughput event-driven systems, legacy modernization, financial services/regulatory engineering (Goldman Sachs FCC), banking & telecom platforms
-- **Software:** IntelliJ IDEA, VS Code, Postman, Swagger, SonarQube, JIRA, GitHub/GitLab, AWS Console; uses AI-assisted coding tools (Claude Code, GitHub Copilot, Cursor, Devin AI, CodeRabbit) daily to accelerate development
+- **Software:** IntelliJ IDEA, VS Code, Postman, Swagger, SonarQube, JIRA, GitHub/GitLab, AWS Console; uses AI-assisted coding tools (Claude Code, GitHub Copilot, Cursor, Devin AI, CodeRabbit, Amazon Q Developer, JetBrains AI Assistant) daily to accelerate development
 - **Also self-studying:** Generative AI / RAG / LangChain / vector databases, through personal side projects — not yet production experience, with the explicit intent of eventually applying this to backend infrastructure. Mention as a forward-looking enthusiasm signal in applications, never as a qualification for an AI/ML-focused role or as evidence of production GenAI experience.
 
 ### Certifications

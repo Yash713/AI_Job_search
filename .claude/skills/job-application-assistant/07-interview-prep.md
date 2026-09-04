@@ -73,6 +73,9 @@ answer yourself; it's not something this file can responsibly guess at. -->
 ### "Why this company specifically?"
 > Customize per company. Must reference: specific projects, company values, market position, or team structure. Never give a generic answer.
 
+### "How did you hear about this role?" / "Have you been in touch with anyone here?"
+> If applicable for this company: mention that after applying, I proactively connected with the recruiter on LinkedIn and expressed my interest in the role directly - sharing my core stack (Java 17, Spring Boot, Apache Kafka, AWS) and background (Goldman Sachs FCC Engineering, Infosys). Frame it as genuine initiative and interest in the specific role, not just a mass application - this is a positive signal of proactivity, not something to downplay.
+
 ## Questions You Should Ask Interviewers
 
 ### About the Role
