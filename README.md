@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/mascot/pip_flight_loop.gif" alt="Pip, the courier bird" width="200">
-</p>
-
 # AI Job Search, creates CV and Cover Letter also apply for you
 
 *The job search that runs on your machine.*
